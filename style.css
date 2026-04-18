@@ -1,0 +1,44 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    background-color: black;
+}
+
+.wire-parent{
+    display: flex;
+    justify-content: center;
+}
+
+.wire{
+    height: 50vh;
+    border:2px solid white;
+}
+
+.bulb-parent{
+    display: flex;
+    justify-content: center;
+    border: 40px;
+}
+
+.bulb{
+    height: 200px;
+    width: 200px;
+    background-color: grey;
+    /* border: 3px solid white; */
+    border-radius: 60% 60% 40% 40%;
+    transition: 0.3s
+}
+
+.button{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+button{
+    color: black;
+    background-color: white;
+    height: 30px;
+    width: 60px;
+}
